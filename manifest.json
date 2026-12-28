@@ -1,7 +1,7 @@
 {
-  "name": "Sigma Pulse - Coleta Offline",
+  "name": "Sigma Pulse - Coleta Municipal",
   "short_name": "Sigma Pulse",
-  "description": "Plataforma de coleta de campo e inteligência estatística offline-first",
+  "description": "Plataforma offline-first de coleta e inteligência estatística para pesquisas municipais",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f172a",
