@@ -29,7 +29,7 @@ def auditar_fraudes(registros):
     for r in registros:
         pid = r["pesquisador_id"]
         total_por_p[pid] += 1
-        duracao = int(float(r["duracao_segundos"]))
+        duracao = int(float(str(r["duracao_segundos"]).replace(",", ".").strip()))
         is_suspeita = duracao < TEMPO_MINIMO_SEGUNDOS
 
         if is_suspeita:
@@ -38,10 +38,10 @@ def auditar_fraudes(registros):
         else:
             validos.append(r)
 
-        if r.get("gps_lat") and r.get("gps_lng"):
+       if r.get("gps_lat") and r.get("gps_lng"):
             pontos_gps.append({
-                "lat": float(r["gps_lat"]),
-                "lng": float(r["gps_lng"]),
+                "lat": float(str(r["gps_lat"]).replace(",", ".").strip()),
+                "lng": float(str(r["gps_lng"]).replace(",", ".").strip()),
                 "pesquisador": pid,
                 "duracao": duracao,
                 "regiao": r.get("regiao", ""),
