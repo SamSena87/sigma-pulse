@@ -56,4 +56,203 @@
       width: 100%; padding: 11px 12px; font-size: 0.95rem;
       border: 1px solid var(--border); border-radius: 8px; background: #fff;
     }
-    .radio
+    .radio-group { display: flex; flex-direction: column; gap: 8px; }
+    .radio-option {
+      display: flex; align-items: center; gap: 10px;
+      padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px;
+      cursor: pointer; font-weight: 400; font-size: 0.92rem;
+    }
+    .radio-option input { transform: scale(1.2); }
+    .btn {
+      width: 100%; padding: 14px; border: none; border-radius: 10px;
+      font-size: 1rem; font-weight: 700; cursor: pointer;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+    .btn-secondary { background: #e2e8f0; color: var(--text); font-size: 0.85rem; padding: 11px; }
+    .audit-info {
+      font-size: 0.78rem; color: var(--muted); display: flex;
+      justify-content: space-between; margin-bottom: 12px;
+    }
+    .toast {
+      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+      background: #0f172a; color: #fff; padding: 10px 18px; border-radius: 999px;
+      font-size: 0.85rem; display: none; z-index: 100;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>Sigma Pulse <span style="font-weight: 400; font-size: 0.85rem; opacity: 0.8;">• Municipal</span></h1>
+      <span id="network-status" class="badge">Verificando...</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="stats">
+      <div class="stat-card"><strong id="count-total">0</strong><span>Coletadas</span></div>
+      <div class="stat-card"><strong id="count-pending">0</strong><span>Pendentes</span></div>
+      <div class="stat-card"><strong id="timer-display">00:00</strong><span>Tempo Atual</span></div>
+    </div>
+
+    <div class="card">
+      <div class="audit-info">
+        <span id="gps-status">GPS: Aguardando...</span>
+        <span id="quota-hint">Cota: Fem (0) | Masc (0)</span>
+      </div>
+      <div class="field">
+        <label for="pesquisador_id">ID do Pesquisador</label>
+        <input type="text" id="pesquisador_id" placeholder="Ex: P-001" required />
+      </div>
+    </div>
+
+    <form id="survey-form">
+      <!-- BLOCO 1: PERFIL / COTAS -->
+      <div class="card">
+        <h2 class="section-title">1. Perfil do Eleitor (Cotas)</h2>
+        <div class="field">
+          <label for="regiao">Região / Zona do Município</label>
+          <select id="regiao" name="regiao" required>
+            <option value="">Selecione...</option>
+            <option value="Centro">Centro</option>
+            <option value="Zona Norte">Zona Norte</option>
+            <option value="Zona Sul">Zona Sul</option>
+            <option value="Zona Leste">Zona Leste</option>
+            <option value="Zona Rural">Zona Rural / Povoados</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="sexo">Sexo</label>
+          <select id="sexo" name="sexo" required>
+            <option value="">Selecione...</option>
+            <option value="Feminino">Feminino</option>
+            <option value="Masculino">Masculino</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="faixa_etaria">Faixa Etária</label>
+          <select id="faixa_etaria" name="faixa_etaria" required>
+            <option value="">Selecione...</option>
+            <option value="16-24">16 a 24 anos</option>
+            <option value="25-34">25 a 34 anos</option>
+            <option value="35-44">35 a 44 anos</option>
+            <option value="45-59">45 a 59 anos</option>
+            <option value="60+">60 anos ou mais</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="escolaridade">Escolaridade</label>
+          <select id="escolaridade" name="escolaridade" required>
+            <option value="">Selecione...</option>
+            <option value="Fundamental">Ensino Fundamental</option>
+            <option value="Medio">Ensino Médio</option>
+            <option value="Superior">Ensino Superior ou +</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="renda">Renda Familiar Mensal</label>
+          <select id="renda" name="renda" required>
+            <option value="">Selecione...</option>
+            <option value="Ate 2 SM">Até 2 salários mínimos</option>
+            <option value="2 a 5 SM">De 2 a 5 salários mínimos</option>
+            <option value="Mais de 5 SM">Mais de 5 salários mínimos</option>
+            <option value="NS/NR">Não sabe / Não respondeu</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- BLOCO 2: INTENÇÃO DE VOTO MUNICIPAL -->
+      <div class="card">
+        <h2 class="section-title">2. Eleição para Prefeito(a)</h2>
+
+        <div class="field">
+          <label for="voto_espontaneo">Se a eleição para prefeito(a) fosse hoje, em quem você votaria? (Espontânea)</label>
+          <input type="text" id="voto_espontaneo" name="voto_espontaneo" placeholder="Digite o nome citado ou NS/NR" />
+        </div>
+
+        <div class="field">
+          <label>Dentre estas opções, em quem você votaria para prefeito(a)? (Estimulada)</label>
+          <div class="radio-group">
+            <label class="radio-option"><input type="radio" name="voto_estimulado" value="Ana Silva (Partido A)" required /> Ana Silva (Partido A)</label>
+            <label class="radio-option"><input type="radio" name="voto_estimulado" value="Bruno Costa (Partido B)" /> Bruno Costa (Partido B)</label>
+            <label class="radio-option"><input type="radio" name="voto_estimulado" value="Carla Mendes (Partido C)" /> Carla Mendes (Partido C)</label>
+            <label class="radio-option"><input type="radio" name="voto_estimulado" value="Branco/Nulo" /> Branco / Nulo</label>
+            <label class="radio-option"><input type="radio" name="voto_estimulado" value="Indeciso" /> Indeciso / Não sabe</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Em qual destes candidatos você NÃO votaria de jeito nenhum? (Rejeição)</label>
+          <div class="radio-group">
+            <label class="radio-option"><input type="radio" name="rejeicao" value="Ana Silva (Partido A)" required /> Ana Silva (Partido A)</label>
+            <label class="radio-option"><input type="radio" name="rejeicao" value="Bruno Costa (Partido B)" /> Bruno Costa (Partido B)</label>
+            <label class="radio-option"><input type="radio" name="rejeicao" value="Carla Mendes (Partido C)" /> Carla Mendes (Partido C)</label>
+            <label class="radio-option"><input type="radio" name="rejeicao" value="Rejeita todos" /> Rejeita todos</label>
+            <label class="radio-option"><input type="radio" name="rejeicao" value="Nao rejeita nenhum" /> Não rejeita nenhum / NS</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="firmeza_voto">Esse seu voto para prefeito(a) é definitivo ou ainda pode mudar?</label>
+          <select id="firmeza_voto" name="firmeza_voto" required>
+            <option value="">Selecione...</option>
+            <option value="Definitivo">É definitivo, não muda mais</option>
+            <option value="Pode mudar">Ainda pode mudar até o dia da eleição</option>
+            <option value="NS/NR">Não sabe / Não respondeu</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- BLOCO 3: AVALIAÇÃO MUNICIPAL -->
+      <div class="card">
+        <h2 class="section-title">3. Avaliação do Município</h2>
+
+        <div class="field">
+          <label for="avaliacao_prefeito">Como você avalia a gestão do atual prefeito(a)?</label>
+          <select id="avaliacao_prefeito" name="avaliacao_prefeito" required>
+            <option value="">Selecione...</option>
+            <option value="Otima/Boa">Ótima / Boa</option>
+            <option value="Regular">Regular</option>
+            <option value="Ruim/Pessima">Ruim / Péssima</option>
+            <option value="NS/NR">Não sabe / Não respondeu</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="principal_problema">Qual o principal problema da nossa cidade hoje?</label>
+          <select id="principal_problema" name="principal_problema" required>
+            <option value="">Selecione...</option>
+            <option value="Saude">Saúde (Postos / Hospitais)</option>
+            <option value="Infraestrutura">Asfalto / Saneamento</option>
+            <option value="Seguranca">Segurança Pública</option>
+            <option value="Educacao">Educação / Creches</option>
+            <option value="Emprego">Emprego e Renda</option>
+          </select>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary">Salvar Entrevista (Offline)</button>
+    </form>
+
+    <div class="card" style="margin-top: 14px;">
+      <h2 class="section-title">4. Sincronização & Exportação</h2>
+      <button type="button" id="btn-sync" class="btn" style="background: #15803d; color: #fff; margin-bottom: 10px;">
+        Sincronizar com Nuvem (Google Sheets)
+      </button>
+      <div class="btn-row">
+        <button type="button" id="btn-export-csv" class="btn btn-secondary">Baixar CSV</button>
+        <button type="button" id="btn-export-json" class="btn btn-secondary">Baixar JSON</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
