@@ -7,6 +7,7 @@ if ('serviceWorker' in navigator) {
 const DB_NAME = 'SigmaPulseDB';
 const DB_VERSION = 1;
 const STORE_NAME = 'entrevistas';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyG50S0HMtQAthxcAx8dsecxojP4A1LTxMg6AdmMbeRZWQufLsRaVG7kqCX8KyefdjpRg/exec';
 let db = null;
 let startTime = Date.now();
 let currentCoords = { lat: null, lng: null, accuracy: null };
@@ -170,7 +171,65 @@ document.getElementById('btn-export-csv').addEventListener('click', async () => 
   const csv = [headers.join(','), ...rows].join('\n');
   downloadFile(csv, `sigma_pulse_municipal_${Date.now()}.csv`, 'text/csv;charset=utf-8;');
 });
+function markAsSynced(ids) {
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(STORE_NAME, 'readwrite');
+    const store = tx.objectStore(STORE_NAME);
+    ids.forEach((id) => {
+      const req = store.get(id);
+      req.onsuccess = () => {
+        const rec = req.result;
+        if (rec) {
+          rec.sincronizado = true;
+          store.put(rec);
+        }
+      };
+    });
+    tx.oncomplete = () => resolve();
+    tx.onerror = (e) => reject(e.target.error);
+  });
+}
 
+document.getElementById('btn-sync').addEventListener('click', async () => {
+  if (!navigator.onLine) {
+    return showToast('Sem internet. Conecte-se ao Wi-Fi ou 4G para sincronizar.');
+  }
+
+  const all = await getAllInterviews();
+  const pending = all.filter(r => !r.sincronizado);
+  if (!pending.length) {
+    return showToast('Nenhuma entrevista pendente para enviar.');
+  }
+
+  const btn = document.getElementById('btn-sync');
+  btn.disabled = true;
+  btn.textContent = `Enviando ${pending.length} entrevista(s)...`;
+
+  // Ajusta o campo "id" para "id_entrevista" esperado pelo Apps Script
+  const payload = pending.map(r => ({
+    ...r,
+    id_entrevista: r.id
+  }));
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors', // Evita bloqueio de CORS do Google Apps Script
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    });
+
+    await markAsSynced(pending.map(r => r.id));
+    await refreshStats();
+    showToast(`${pending.length} entrevista(s) enviada(s) para a planilha!`);
+  } catch (err) {
+    console.error(err);
+    showToast('Erro ao sincronizar. Tente novamente.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Sincronizar com Nuvem (Google Sheets)';
+  }
+});
 window.addEventListener('online', updateNetworkStatus);
 window.addEventListener('offline', updateNetworkStatus);
 
