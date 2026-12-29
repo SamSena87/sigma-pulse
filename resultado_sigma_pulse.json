@@ -8,6 +8,7 @@
     "margem_erro_pp": 4.97,
     "nivel_confianca_pct": 95
   },
+  "parecer_ia": "Com 482 entrevistas válidas (após descarte automático de 18 registros abaixo de 45s) e margem de erro de ±4.97 p.p. (DEFF 1.24), Ana Silva (Partido A) lidera o cenário ponderado com 33.4%, contra 29.7% de Bruno Costa (Partido B). O ajuste de Raking alterou o resultado bruto de Ana Silva (Partido A) em +2.3 p.p.",
   "auditoria": [
     {
       "pesquisador_id": "P-004",
@@ -20,6 +21,4008 @@
       "entrevistas_suspeitas": 8,
       "total_coletado": 68,
       "taxa_anomalia_pct": 11.8
+    }
+  ],
+  "mapa_gps": [
+    {
+      "lat": -4.842879,
+      "lng": -43.341907,
+      "pesquisador": "P-009",
+      "duracao": 101,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874484,
+      "lng": -43.387958,
+      "pesquisador": "P-006",
+      "duracao": 311,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.88593,
+      "lng": -43.371542,
+      "pesquisador": "P-004",
+      "duracao": 115,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845077,
+      "lng": -43.332,
+      "pesquisador": "P-009",
+      "duracao": 258,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.883226,
+      "lng": -43.338851,
+      "pesquisador": "P-003",
+      "duracao": 212,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.888553,
+      "lng": -43.364287,
+      "pesquisador": "P-007",
+      "duracao": 297,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.857959,
+      "lng": -43.378494,
+      "pesquisador": "P-005",
+      "duracao": 279,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.888945,
+      "lng": -43.329539,
+      "pesquisador": "P-009",
+      "duracao": 23,
+      "regiao": "Zona Rural",
+      "suspeita": true
+    },
+    {
+      "lat": -4.87118,
+      "lng": -43.32134,
+      "pesquisador": "P-004",
+      "duracao": 233,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.857009,
+      "lng": -43.371507,
+      "pesquisador": "P-006",
+      "duracao": 315,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.847258,
+      "lng": -43.345767,
+      "pesquisador": "P-001",
+      "duracao": 281,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84735,
+      "lng": -43.353159,
+      "pesquisador": "P-002",
+      "duracao": 235,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.844239,
+      "lng": -43.339865,
+      "pesquisador": "P-005",
+      "duracao": 211,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.833406,
+      "lng": -43.386204,
+      "pesquisador": "P-009",
+      "duracao": 109,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874407,
+      "lng": -43.381839,
+      "pesquisador": "P-006",
+      "duracao": 278,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881958,
+      "lng": -43.332638,
+      "pesquisador": "P-006",
+      "duracao": 157,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.878256,
+      "lng": -43.366998,
+      "pesquisador": "P-005",
+      "duracao": 164,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.863062,
+      "lng": -43.390323,
+      "pesquisador": "P-009",
+      "duracao": 208,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.875533,
+      "lng": -43.383804,
+      "pesquisador": "P-004",
+      "duracao": 23,
+      "regiao": "Zona Rural",
+      "suspeita": true
+    },
+    {
+      "lat": -4.846107,
+      "lng": -43.339546,
+      "pesquisador": "P-007",
+      "duracao": 180,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.873498,
+      "lng": -43.386141,
+      "pesquisador": "P-009",
+      "duracao": 18,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.850565,
+      "lng": -43.3552,
+      "pesquisador": "P-006",
+      "duracao": 183,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846563,
+      "lng": -43.382276,
+      "pesquisador": "P-010",
+      "duracao": 179,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872916,
+      "lng": -43.360908,
+      "pesquisador": "P-001",
+      "duracao": 308,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.871271,
+      "lng": -43.334541,
+      "pesquisador": "P-004",
+      "duracao": 118,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86324,
+      "lng": -43.378688,
+      "pesquisador": "P-002",
+      "duracao": 96,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.82952,
+      "lng": -43.359786,
+      "pesquisador": "P-007",
+      "duracao": 224,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.883314,
+      "lng": -43.374812,
+      "pesquisador": "P-009",
+      "duracao": 176,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.827008,
+      "lng": -43.370097,
+      "pesquisador": "P-008",
+      "duracao": 192,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860283,
+      "lng": -43.382066,
+      "pesquisador": "P-003",
+      "duracao": 198,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840359,
+      "lng": -43.332765,
+      "pesquisador": "P-007",
+      "duracao": 320,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884165,
+      "lng": -43.344138,
+      "pesquisador": "P-003",
+      "duracao": 254,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829438,
+      "lng": -43.364729,
+      "pesquisador": "P-010",
+      "duracao": 174,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.857583,
+      "lng": -43.367114,
+      "pesquisador": "P-006",
+      "duracao": 204,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.835199,
+      "lng": -43.349527,
+      "pesquisador": "P-008",
+      "duracao": 218,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.873424,
+      "lng": -43.349269,
+      "pesquisador": "P-005",
+      "duracao": 299,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846523,
+      "lng": -43.365169,
+      "pesquisador": "P-004",
+      "duracao": 198,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.841298,
+      "lng": -43.371645,
+      "pesquisador": "P-004",
+      "duracao": 142,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.832208,
+      "lng": -43.356638,
+      "pesquisador": "P-003",
+      "duracao": 273,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83622,
+      "lng": -43.324561,
+      "pesquisador": "P-003",
+      "duracao": 108,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825792,
+      "lng": -43.384054,
+      "pesquisador": "P-001",
+      "duracao": 253,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.844883,
+      "lng": -43.326326,
+      "pesquisador": "P-008",
+      "duracao": 315,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860191,
+      "lng": -43.369714,
+      "pesquisador": "P-008",
+      "duracao": 168,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.890184,
+      "lng": -43.338061,
+      "pesquisador": "P-005",
+      "duracao": 100,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846619,
+      "lng": -43.362968,
+      "pesquisador": "P-008",
+      "duracao": 200,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840049,
+      "lng": -43.347221,
+      "pesquisador": "P-006",
+      "duracao": 227,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829095,
+      "lng": -43.358699,
+      "pesquisador": "P-004",
+      "duracao": 118,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.888113,
+      "lng": -43.336913,
+      "pesquisador": "P-003",
+      "duracao": 286,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.85496,
+      "lng": -43.359126,
+      "pesquisador": "P-009",
+      "duracao": 180,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825462,
+      "lng": -43.382163,
+      "pesquisador": "P-003",
+      "duracao": 261,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.887378,
+      "lng": -43.368,
+      "pesquisador": "P-007",
+      "duracao": 254,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881354,
+      "lng": -43.370037,
+      "pesquisador": "P-002",
+      "duracao": 120,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.852179,
+      "lng": -43.374747,
+      "pesquisador": "P-008",
+      "duracao": 156,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.871851,
+      "lng": -43.321044,
+      "pesquisador": "P-008",
+      "duracao": 159,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829709,
+      "lng": -43.370966,
+      "pesquisador": "P-008",
+      "duracao": 250,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86746,
+      "lng": -43.381801,
+      "pesquisador": "P-001",
+      "duracao": 207,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884938,
+      "lng": -43.323597,
+      "pesquisador": "P-006",
+      "duracao": 170,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866328,
+      "lng": -43.346302,
+      "pesquisador": "P-005",
+      "duracao": 189,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.889826,
+      "lng": -43.388395,
+      "pesquisador": "P-002",
+      "duracao": 199,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.858746,
+      "lng": -43.362432,
+      "pesquisador": "P-002",
+      "duracao": 262,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846606,
+      "lng": -43.346081,
+      "pesquisador": "P-008",
+      "duracao": 126,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.873591,
+      "lng": -43.322118,
+      "pesquisador": "P-010",
+      "duracao": 296,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.861621,
+      "lng": -43.365657,
+      "pesquisador": "P-002",
+      "duracao": 124,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.885443,
+      "lng": -43.341132,
+      "pesquisador": "P-007",
+      "duracao": 197,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84717,
+      "lng": -43.329561,
+      "pesquisador": "P-002",
+      "duracao": 120,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.834776,
+      "lng": -43.384474,
+      "pesquisador": "P-002",
+      "duracao": 216,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.871129,
+      "lng": -43.383748,
+      "pesquisador": "P-005",
+      "duracao": 108,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.85037,
+      "lng": -43.344952,
+      "pesquisador": "P-009",
+      "duracao": 252,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.863612,
+      "lng": -43.367137,
+      "pesquisador": "P-004",
+      "duracao": 230,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840154,
+      "lng": -43.383033,
+      "pesquisador": "P-005",
+      "duracao": 201,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892459,
+      "lng": -43.338709,
+      "pesquisador": "P-006",
+      "duracao": 169,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.843335,
+      "lng": -43.361761,
+      "pesquisador": "P-010",
+      "duracao": 204,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.869234,
+      "lng": -43.367685,
+      "pesquisador": "P-005",
+      "duracao": 317,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.82641,
+      "lng": -43.347044,
+      "pesquisador": "P-002",
+      "duracao": 134,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.889068,
+      "lng": -43.355486,
+      "pesquisador": "P-005",
+      "duracao": 172,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829367,
+      "lng": -43.350984,
+      "pesquisador": "P-001",
+      "duracao": 284,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.856408,
+      "lng": -43.379888,
+      "pesquisador": "P-008",
+      "duracao": 207,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.887295,
+      "lng": -43.344547,
+      "pesquisador": "P-003",
+      "duracao": 249,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.847778,
+      "lng": -43.361362,
+      "pesquisador": "P-009",
+      "duracao": 270,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846665,
+      "lng": -43.329653,
+      "pesquisador": "P-009",
+      "duracao": 284,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.855619,
+      "lng": -43.369337,
+      "pesquisador": "P-008",
+      "duracao": 167,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848117,
+      "lng": -43.329812,
+      "pesquisador": "P-005",
+      "duracao": 318,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.889272,
+      "lng": -43.35586,
+      "pesquisador": "P-001",
+      "duracao": 184,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.849926,
+      "lng": -43.32759,
+      "pesquisador": "P-008",
+      "duracao": 289,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.855476,
+      "lng": -43.346763,
+      "pesquisador": "P-008",
+      "duracao": 123,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865668,
+      "lng": -43.358091,
+      "pesquisador": "P-009",
+      "duracao": 224,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83846,
+      "lng": -43.358476,
+      "pesquisador": "P-003",
+      "duracao": 181,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.890437,
+      "lng": -43.345717,
+      "pesquisador": "P-008",
+      "duracao": 234,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83719,
+      "lng": -43.37233,
+      "pesquisador": "P-006",
+      "duracao": 222,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842123,
+      "lng": -43.327187,
+      "pesquisador": "P-008",
+      "duracao": 184,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884164,
+      "lng": -43.37448,
+      "pesquisador": "P-008",
+      "duracao": 295,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.879977,
+      "lng": -43.354758,
+      "pesquisador": "P-001",
+      "duracao": 124,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86868,
+      "lng": -43.386454,
+      "pesquisador": "P-006",
+      "duracao": 117,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867176,
+      "lng": -43.334744,
+      "pesquisador": "P-009",
+      "duracao": 187,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884017,
+      "lng": -43.332966,
+      "pesquisador": "P-009",
+      "duracao": 214,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.88748,
+      "lng": -43.377259,
+      "pesquisador": "P-005",
+      "duracao": 227,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.889818,
+      "lng": -43.346098,
+      "pesquisador": "P-001",
+      "duracao": 105,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.887892,
+      "lng": -43.386806,
+      "pesquisador": "P-005",
+      "duracao": 198,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874277,
+      "lng": -43.373646,
+      "pesquisador": "P-008",
+      "duracao": 156,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.831465,
+      "lng": -43.356184,
+      "pesquisador": "P-008",
+      "duracao": 226,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874487,
+      "lng": -43.365396,
+      "pesquisador": "P-003",
+      "duracao": 205,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.837357,
+      "lng": -43.367264,
+      "pesquisador": "P-007",
+      "duracao": 119,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865493,
+      "lng": -43.347845,
+      "pesquisador": "P-006",
+      "duracao": 251,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.859779,
+      "lng": -43.323305,
+      "pesquisador": "P-001",
+      "duracao": 318,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.863685,
+      "lng": -43.362093,
+      "pesquisador": "P-008",
+      "duracao": 99,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.855681,
+      "lng": -43.352761,
+      "pesquisador": "P-008",
+      "duracao": 139,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.827586,
+      "lng": -43.340483,
+      "pesquisador": "P-009",
+      "duracao": 184,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.859464,
+      "lng": -43.376855,
+      "pesquisador": "P-005",
+      "duracao": 208,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839046,
+      "lng": -43.390637,
+      "pesquisador": "P-002",
+      "duracao": 215,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842382,
+      "lng": -43.325433,
+      "pesquisador": "P-009",
+      "duracao": 154,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.82419,
+      "lng": -43.371081,
+      "pesquisador": "P-002",
+      "duracao": 249,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83999,
+      "lng": -43.378715,
+      "pesquisador": "P-010",
+      "duracao": 170,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842398,
+      "lng": -43.390199,
+      "pesquisador": "P-005",
+      "duracao": 179,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825985,
+      "lng": -43.357527,
+      "pesquisador": "P-004",
+      "duracao": 252,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867675,
+      "lng": -43.326793,
+      "pesquisador": "P-009",
+      "duracao": 209,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.883764,
+      "lng": -43.36192,
+      "pesquisador": "P-001",
+      "duracao": 302,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872904,
+      "lng": -43.378401,
+      "pesquisador": "P-008",
+      "duracao": 112,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.880507,
+      "lng": -43.353392,
+      "pesquisador": "P-006",
+      "duracao": 262,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.836337,
+      "lng": -43.361653,
+      "pesquisador": "P-002",
+      "duracao": 143,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.857727,
+      "lng": -43.370752,
+      "pesquisador": "P-001",
+      "duracao": 293,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.858307,
+      "lng": -43.32294,
+      "pesquisador": "P-007",
+      "duracao": 139,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.863844,
+      "lng": -43.353901,
+      "pesquisador": "P-007",
+      "duracao": 238,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845998,
+      "lng": -43.375809,
+      "pesquisador": "P-010",
+      "duracao": 143,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.876247,
+      "lng": -43.368487,
+      "pesquisador": "P-007",
+      "duracao": 147,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.832514,
+      "lng": -43.339112,
+      "pesquisador": "P-001",
+      "duracao": 200,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842351,
+      "lng": -43.339228,
+      "pesquisador": "P-008",
+      "duracao": 305,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892553,
+      "lng": -43.381376,
+      "pesquisador": "P-001",
+      "duracao": 304,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842447,
+      "lng": -43.353498,
+      "pesquisador": "P-001",
+      "duracao": 98,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825849,
+      "lng": -43.35887,
+      "pesquisador": "P-002",
+      "duracao": 196,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.85801,
+      "lng": -43.360626,
+      "pesquisador": "P-003",
+      "duracao": 97,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.890697,
+      "lng": -43.325986,
+      "pesquisador": "P-010",
+      "duracao": 234,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840107,
+      "lng": -43.381203,
+      "pesquisador": "P-006",
+      "duracao": 233,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.868093,
+      "lng": -43.32512,
+      "pesquisador": "P-008",
+      "duracao": 210,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892636,
+      "lng": -43.369421,
+      "pesquisador": "P-002",
+      "duracao": 187,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865854,
+      "lng": -43.385071,
+      "pesquisador": "P-005",
+      "duracao": 98,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.826904,
+      "lng": -43.340537,
+      "pesquisador": "P-006",
+      "duracao": 114,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.870553,
+      "lng": -43.32469,
+      "pesquisador": "P-003",
+      "duracao": 247,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.823191,
+      "lng": -43.378405,
+      "pesquisador": "P-004",
+      "duracao": 239,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846894,
+      "lng": -43.340933,
+      "pesquisador": "P-004",
+      "duracao": 172,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.828992,
+      "lng": -43.383344,
+      "pesquisador": "P-010",
+      "duracao": 232,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.852364,
+      "lng": -43.350734,
+      "pesquisador": "P-009",
+      "duracao": 225,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.871168,
+      "lng": -43.359127,
+      "pesquisador": "P-003",
+      "duracao": 281,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.880788,
+      "lng": -43.379791,
+      "pesquisador": "P-004",
+      "duracao": 284,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840337,
+      "lng": -43.334389,
+      "pesquisador": "P-004",
+      "duracao": 18,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.833814,
+      "lng": -43.347785,
+      "pesquisador": "P-006",
+      "duracao": 124,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.828659,
+      "lng": -43.325851,
+      "pesquisador": "P-009",
+      "duracao": 219,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.858579,
+      "lng": -43.34129,
+      "pesquisador": "P-007",
+      "duracao": 221,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874248,
+      "lng": -43.352983,
+      "pesquisador": "P-010",
+      "duracao": 123,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83243,
+      "lng": -43.382783,
+      "pesquisador": "P-002",
+      "duracao": 315,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.870344,
+      "lng": -43.341716,
+      "pesquisador": "P-009",
+      "duracao": 247,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.843202,
+      "lng": -43.333006,
+      "pesquisador": "P-004",
+      "duracao": 128,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892827,
+      "lng": -43.336811,
+      "pesquisador": "P-006",
+      "duracao": 219,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83333,
+      "lng": -43.335819,
+      "pesquisador": "P-003",
+      "duracao": 242,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.827709,
+      "lng": -43.371819,
+      "pesquisador": "P-003",
+      "duracao": 172,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.856639,
+      "lng": -43.359845,
+      "pesquisador": "P-010",
+      "duracao": 128,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.823494,
+      "lng": -43.381,
+      "pesquisador": "P-003",
+      "duracao": 293,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866118,
+      "lng": -43.323573,
+      "pesquisador": "P-010",
+      "duracao": 126,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840651,
+      "lng": -43.370312,
+      "pesquisador": "P-009",
+      "duracao": 250,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867421,
+      "lng": -43.343194,
+      "pesquisador": "P-010",
+      "duracao": 309,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848162,
+      "lng": -43.353364,
+      "pesquisador": "P-007",
+      "duracao": 274,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.875886,
+      "lng": -43.326276,
+      "pesquisador": "P-004",
+      "duracao": 281,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866969,
+      "lng": -43.338516,
+      "pesquisador": "P-005",
+      "duracao": 279,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867262,
+      "lng": -43.373142,
+      "pesquisador": "P-010",
+      "duracao": 314,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829024,
+      "lng": -43.339153,
+      "pesquisador": "P-009",
+      "duracao": 104,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860443,
+      "lng": -43.371239,
+      "pesquisador": "P-002",
+      "duracao": 197,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892554,
+      "lng": -43.362297,
+      "pesquisador": "P-004",
+      "duracao": 234,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.873412,
+      "lng": -43.387927,
+      "pesquisador": "P-003",
+      "duracao": 110,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874731,
+      "lng": -43.368949,
+      "pesquisador": "P-004",
+      "duracao": 128,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839076,
+      "lng": -43.359366,
+      "pesquisador": "P-006",
+      "duracao": 232,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872081,
+      "lng": -43.333594,
+      "pesquisador": "P-001",
+      "duracao": 226,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84496,
+      "lng": -43.32537,
+      "pesquisador": "P-007",
+      "duracao": 305,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881241,
+      "lng": -43.350828,
+      "pesquisador": "P-008",
+      "duracao": 105,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.888731,
+      "lng": -43.371416,
+      "pesquisador": "P-009",
+      "duracao": 320,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865813,
+      "lng": -43.378413,
+      "pesquisador": "P-009",
+      "duracao": 239,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.823253,
+      "lng": -43.375641,
+      "pesquisador": "P-001",
+      "duracao": 231,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.826614,
+      "lng": -43.332431,
+      "pesquisador": "P-003",
+      "duracao": 239,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.891466,
+      "lng": -43.349937,
+      "pesquisador": "P-006",
+      "duracao": 300,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.87079,
+      "lng": -43.341497,
+      "pesquisador": "P-008",
+      "duracao": 206,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.880254,
+      "lng": -43.368725,
+      "pesquisador": "P-010",
+      "duracao": 195,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874435,
+      "lng": -43.373532,
+      "pesquisador": "P-008",
+      "duracao": 180,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839923,
+      "lng": -43.375209,
+      "pesquisador": "P-010",
+      "duracao": 296,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.859208,
+      "lng": -43.38883,
+      "pesquisador": "P-010",
+      "duracao": 247,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83421,
+      "lng": -43.380249,
+      "pesquisador": "P-010",
+      "duracao": 195,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846727,
+      "lng": -43.38462,
+      "pesquisador": "P-008",
+      "duracao": 215,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.855099,
+      "lng": -43.323051,
+      "pesquisador": "P-006",
+      "duracao": 266,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829968,
+      "lng": -43.334968,
+      "pesquisador": "P-009",
+      "duracao": 103,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.870618,
+      "lng": -43.340103,
+      "pesquisador": "P-010",
+      "duracao": 132,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.851845,
+      "lng": -43.337914,
+      "pesquisador": "P-003",
+      "duracao": 133,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845343,
+      "lng": -43.36288,
+      "pesquisador": "P-010",
+      "duracao": 131,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.832177,
+      "lng": -43.381593,
+      "pesquisador": "P-002",
+      "duracao": 273,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.871221,
+      "lng": -43.355524,
+      "pesquisador": "P-003",
+      "duracao": 297,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848521,
+      "lng": -43.382329,
+      "pesquisador": "P-009",
+      "duracao": 213,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.852942,
+      "lng": -43.323456,
+      "pesquisador": "P-004",
+      "duracao": 13,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.825308,
+      "lng": -43.346008,
+      "pesquisador": "P-009",
+      "duracao": 20,
+      "regiao": "Zona Sul",
+      "suspeita": true
+    },
+    {
+      "lat": -4.873213,
+      "lng": -43.343091,
+      "pesquisador": "P-010",
+      "duracao": 238,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846763,
+      "lng": -43.343347,
+      "pesquisador": "P-010",
+      "duracao": 300,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.827153,
+      "lng": -43.365905,
+      "pesquisador": "P-008",
+      "duracao": 295,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.877367,
+      "lng": -43.33,
+      "pesquisador": "P-004",
+      "duracao": 117,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872115,
+      "lng": -43.387216,
+      "pesquisador": "P-007",
+      "duracao": 317,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.861356,
+      "lng": -43.376343,
+      "pesquisador": "P-001",
+      "duracao": 257,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.834674,
+      "lng": -43.37766,
+      "pesquisador": "P-006",
+      "duracao": 98,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862643,
+      "lng": -43.342925,
+      "pesquisador": "P-009",
+      "duracao": 247,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884379,
+      "lng": -43.341222,
+      "pesquisador": "P-009",
+      "duracao": 245,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.882281,
+      "lng": -43.342337,
+      "pesquisador": "P-008",
+      "duracao": 159,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.879018,
+      "lng": -43.37259,
+      "pesquisador": "P-004",
+      "duracao": 222,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.858413,
+      "lng": -43.324539,
+      "pesquisador": "P-010",
+      "duracao": 123,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.841302,
+      "lng": -43.38435,
+      "pesquisador": "P-006",
+      "duracao": 187,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.8345,
+      "lng": -43.342707,
+      "pesquisador": "P-008",
+      "duracao": 197,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.838458,
+      "lng": -43.348205,
+      "pesquisador": "P-010",
+      "duracao": 141,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.856383,
+      "lng": -43.341959,
+      "pesquisador": "P-006",
+      "duracao": 266,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881422,
+      "lng": -43.3384,
+      "pesquisador": "P-008",
+      "duracao": 215,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.847264,
+      "lng": -43.383815,
+      "pesquisador": "P-008",
+      "duracao": 125,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.861188,
+      "lng": -43.351789,
+      "pesquisador": "P-004",
+      "duracao": 304,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881509,
+      "lng": -43.381169,
+      "pesquisador": "P-001",
+      "duracao": 122,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.830577,
+      "lng": -43.358983,
+      "pesquisador": "P-002",
+      "duracao": 245,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.835933,
+      "lng": -43.383751,
+      "pesquisador": "P-003",
+      "duracao": 243,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.833985,
+      "lng": -43.352654,
+      "pesquisador": "P-009",
+      "duracao": 249,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884922,
+      "lng": -43.366343,
+      "pesquisador": "P-006",
+      "duracao": 272,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840487,
+      "lng": -43.379735,
+      "pesquisador": "P-004",
+      "duracao": 109,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.876368,
+      "lng": -43.336098,
+      "pesquisador": "P-009",
+      "duracao": 260,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848635,
+      "lng": -43.341332,
+      "pesquisador": "P-004",
+      "duracao": 208,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874503,
+      "lng": -43.379735,
+      "pesquisador": "P-005",
+      "duracao": 204,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.877603,
+      "lng": -43.378129,
+      "pesquisador": "P-006",
+      "duracao": 113,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840351,
+      "lng": -43.345549,
+      "pesquisador": "P-009",
+      "duracao": 216,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829206,
+      "lng": -43.333452,
+      "pesquisador": "P-005",
+      "duracao": 233,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845022,
+      "lng": -43.332503,
+      "pesquisador": "P-004",
+      "duracao": 148,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.875366,
+      "lng": -43.386069,
+      "pesquisador": "P-003",
+      "duracao": 108,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.828037,
+      "lng": -43.383571,
+      "pesquisador": "P-002",
+      "duracao": 312,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84559,
+      "lng": -43.327008,
+      "pesquisador": "P-003",
+      "duracao": 257,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.847785,
+      "lng": -43.355121,
+      "pesquisador": "P-007",
+      "duracao": 149,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.886126,
+      "lng": -43.340209,
+      "pesquisador": "P-002",
+      "duracao": 266,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.870857,
+      "lng": -43.361018,
+      "pesquisador": "P-006",
+      "duracao": 240,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.850536,
+      "lng": -43.332074,
+      "pesquisador": "P-003",
+      "duracao": 122,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874757,
+      "lng": -43.328421,
+      "pesquisador": "P-001",
+      "duracao": 149,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881391,
+      "lng": -43.35501,
+      "pesquisador": "P-010",
+      "duracao": 312,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829459,
+      "lng": -43.365712,
+      "pesquisador": "P-004",
+      "duracao": 266,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.851862,
+      "lng": -43.328124,
+      "pesquisador": "P-007",
+      "duracao": 191,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.856982,
+      "lng": -43.371343,
+      "pesquisador": "P-004",
+      "duracao": 137,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.875943,
+      "lng": -43.382048,
+      "pesquisador": "P-007",
+      "duracao": 308,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.886998,
+      "lng": -43.359556,
+      "pesquisador": "P-005",
+      "duracao": 264,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.888181,
+      "lng": -43.364525,
+      "pesquisador": "P-010",
+      "duracao": 211,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846843,
+      "lng": -43.327861,
+      "pesquisador": "P-002",
+      "duracao": 125,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.863216,
+      "lng": -43.373184,
+      "pesquisador": "P-010",
+      "duracao": 245,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867641,
+      "lng": -43.380165,
+      "pesquisador": "P-006",
+      "duracao": 300,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.868895,
+      "lng": -43.341615,
+      "pesquisador": "P-005",
+      "duracao": 159,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848489,
+      "lng": -43.334694,
+      "pesquisador": "P-007",
+      "duracao": 136,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.858394,
+      "lng": -43.39025,
+      "pesquisador": "P-003",
+      "duracao": 109,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.851974,
+      "lng": -43.354758,
+      "pesquisador": "P-007",
+      "duracao": 185,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.885547,
+      "lng": -43.385933,
+      "pesquisador": "P-009",
+      "duracao": 17,
+      "regiao": "Zona Rural",
+      "suspeita": true
+    },
+    {
+      "lat": -4.86075,
+      "lng": -43.349922,
+      "pesquisador": "P-008",
+      "duracao": 293,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845841,
+      "lng": -43.333525,
+      "pesquisador": "P-002",
+      "duracao": 168,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.878806,
+      "lng": -43.373521,
+      "pesquisador": "P-004",
+      "duracao": 162,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.873769,
+      "lng": -43.378199,
+      "pesquisador": "P-010",
+      "duracao": 320,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.870904,
+      "lng": -43.390411,
+      "pesquisador": "P-009",
+      "duracao": 273,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.833197,
+      "lng": -43.371426,
+      "pesquisador": "P-006",
+      "duracao": 287,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.858028,
+      "lng": -43.321311,
+      "pesquisador": "P-003",
+      "duracao": 97,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867733,
+      "lng": -43.351775,
+      "pesquisador": "P-006",
+      "duracao": 210,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.887511,
+      "lng": -43.348044,
+      "pesquisador": "P-008",
+      "duracao": 293,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.847875,
+      "lng": -43.372013,
+      "pesquisador": "P-005",
+      "duracao": 169,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.885789,
+      "lng": -43.386535,
+      "pesquisador": "P-003",
+      "duracao": 148,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.856128,
+      "lng": -43.379057,
+      "pesquisador": "P-003",
+      "duracao": 255,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.856358,
+      "lng": -43.346233,
+      "pesquisador": "P-010",
+      "duracao": 256,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.828454,
+      "lng": -43.324713,
+      "pesquisador": "P-001",
+      "duracao": 231,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874591,
+      "lng": -43.361443,
+      "pesquisador": "P-007",
+      "duracao": 307,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.873951,
+      "lng": -43.347407,
+      "pesquisador": "P-010",
+      "duracao": 211,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.837038,
+      "lng": -43.321143,
+      "pesquisador": "P-005",
+      "duracao": 202,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83923,
+      "lng": -43.373573,
+      "pesquisador": "P-002",
+      "duracao": 98,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.88445,
+      "lng": -43.357314,
+      "pesquisador": "P-009",
+      "duracao": 285,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.851265,
+      "lng": -43.365002,
+      "pesquisador": "P-009",
+      "duracao": 13,
+      "regiao": "Centro",
+      "suspeita": true
+    },
+    {
+      "lat": -4.847875,
+      "lng": -43.366688,
+      "pesquisador": "P-009",
+      "duracao": 176,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.832264,
+      "lng": -43.349092,
+      "pesquisador": "P-008",
+      "duracao": 177,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84253,
+      "lng": -43.34492,
+      "pesquisador": "P-004",
+      "duracao": 253,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.885506,
+      "lng": -43.377587,
+      "pesquisador": "P-001",
+      "duracao": 140,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.836929,
+      "lng": -43.386751,
+      "pesquisador": "P-002",
+      "duracao": 308,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866027,
+      "lng": -43.377482,
+      "pesquisador": "P-004",
+      "duracao": 120,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.869374,
+      "lng": -43.379928,
+      "pesquisador": "P-007",
+      "duracao": 235,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84088,
+      "lng": -43.365799,
+      "pesquisador": "P-009",
+      "duracao": 291,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.890358,
+      "lng": -43.366104,
+      "pesquisador": "P-004",
+      "duracao": 20,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.829464,
+      "lng": -43.349334,
+      "pesquisador": "P-010",
+      "duracao": 271,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.8922,
+      "lng": -43.336581,
+      "pesquisador": "P-010",
+      "duracao": 312,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872715,
+      "lng": -43.363397,
+      "pesquisador": "P-004",
+      "duracao": 118,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84988,
+      "lng": -43.339503,
+      "pesquisador": "P-004",
+      "duracao": 241,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.835489,
+      "lng": -43.334804,
+      "pesquisador": "P-006",
+      "duracao": 138,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.868971,
+      "lng": -43.3347,
+      "pesquisador": "P-005",
+      "duracao": 304,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881078,
+      "lng": -43.371119,
+      "pesquisador": "P-004",
+      "duracao": 28,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.843322,
+      "lng": -43.327729,
+      "pesquisador": "P-009",
+      "duracao": 192,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845098,
+      "lng": -43.366124,
+      "pesquisador": "P-001",
+      "duracao": 135,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865501,
+      "lng": -43.381392,
+      "pesquisador": "P-006",
+      "duracao": 133,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.836993,
+      "lng": -43.330619,
+      "pesquisador": "P-009",
+      "duracao": 243,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.831425,
+      "lng": -43.340104,
+      "pesquisador": "P-006",
+      "duracao": 142,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.87432,
+      "lng": -43.351307,
+      "pesquisador": "P-010",
+      "duracao": 290,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.890744,
+      "lng": -43.337482,
+      "pesquisador": "P-004",
+      "duracao": 136,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.838665,
+      "lng": -43.348445,
+      "pesquisador": "P-007",
+      "duracao": 158,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865307,
+      "lng": -43.339538,
+      "pesquisador": "P-009",
+      "duracao": 157,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.883043,
+      "lng": -43.332907,
+      "pesquisador": "P-009",
+      "duracao": 271,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.875494,
+      "lng": -43.34258,
+      "pesquisador": "P-008",
+      "duracao": 320,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.869536,
+      "lng": -43.330009,
+      "pesquisador": "P-003",
+      "duracao": 291,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.858166,
+      "lng": -43.356095,
+      "pesquisador": "P-004",
+      "duracao": 20,
+      "regiao": "Centro",
+      "suspeita": true
+    },
+    {
+      "lat": -4.882622,
+      "lng": -43.345271,
+      "pesquisador": "P-001",
+      "duracao": 148,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825359,
+      "lng": -43.338547,
+      "pesquisador": "P-009",
+      "duracao": 241,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.878311,
+      "lng": -43.376366,
+      "pesquisador": "P-007",
+      "duracao": 229,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.88392,
+      "lng": -43.351616,
+      "pesquisador": "P-006",
+      "duracao": 254,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.889816,
+      "lng": -43.366524,
+      "pesquisador": "P-007",
+      "duracao": 252,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.869864,
+      "lng": -43.367344,
+      "pesquisador": "P-003",
+      "duracao": 102,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.853454,
+      "lng": -43.343526,
+      "pesquisador": "P-009",
+      "duracao": 308,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.879883,
+      "lng": -43.382821,
+      "pesquisador": "P-010",
+      "duracao": 241,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.886518,
+      "lng": -43.35558,
+      "pesquisador": "P-004",
+      "duracao": 294,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865869,
+      "lng": -43.330463,
+      "pesquisador": "P-001",
+      "duracao": 147,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.879522,
+      "lng": -43.371635,
+      "pesquisador": "P-006",
+      "duracao": 148,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.875862,
+      "lng": -43.386013,
+      "pesquisador": "P-005",
+      "duracao": 275,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.868106,
+      "lng": -43.367737,
+      "pesquisador": "P-008",
+      "duracao": 271,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.876781,
+      "lng": -43.375334,
+      "pesquisador": "P-008",
+      "duracao": 276,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839244,
+      "lng": -43.348689,
+      "pesquisador": "P-003",
+      "duracao": 311,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86915,
+      "lng": -43.334026,
+      "pesquisador": "P-007",
+      "duracao": 218,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.835458,
+      "lng": -43.378668,
+      "pesquisador": "P-009",
+      "duracao": 178,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.882555,
+      "lng": -43.353812,
+      "pesquisador": "P-003",
+      "duracao": 95,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.82395,
+      "lng": -43.362706,
+      "pesquisador": "P-001",
+      "duracao": 244,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866205,
+      "lng": -43.36429,
+      "pesquisador": "P-006",
+      "duracao": 255,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862429,
+      "lng": -43.321685,
+      "pesquisador": "P-008",
+      "duracao": 131,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.85068,
+      "lng": -43.350544,
+      "pesquisador": "P-003",
+      "duracao": 152,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.856814,
+      "lng": -43.354365,
+      "pesquisador": "P-005",
+      "duracao": 229,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.841633,
+      "lng": -43.361529,
+      "pesquisador": "P-008",
+      "duracao": 226,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.859067,
+      "lng": -43.382123,
+      "pesquisador": "P-001",
+      "duracao": 254,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.880343,
+      "lng": -43.354083,
+      "pesquisador": "P-004",
+      "duracao": 161,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848042,
+      "lng": -43.338116,
+      "pesquisador": "P-006",
+      "duracao": 282,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.828094,
+      "lng": -43.359583,
+      "pesquisador": "P-001",
+      "duracao": 206,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.852108,
+      "lng": -43.358722,
+      "pesquisador": "P-005",
+      "duracao": 120,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842232,
+      "lng": -43.373367,
+      "pesquisador": "P-006",
+      "duracao": 209,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825298,
+      "lng": -43.32828,
+      "pesquisador": "P-010",
+      "duracao": 263,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865799,
+      "lng": -43.321283,
+      "pesquisador": "P-001",
+      "duracao": 293,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.89056,
+      "lng": -43.386071,
+      "pesquisador": "P-005",
+      "duracao": 208,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862476,
+      "lng": -43.331917,
+      "pesquisador": "P-008",
+      "duracao": 292,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.833266,
+      "lng": -43.367196,
+      "pesquisador": "P-006",
+      "duracao": 118,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.890501,
+      "lng": -43.389224,
+      "pesquisador": "P-004",
+      "duracao": 207,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884727,
+      "lng": -43.334503,
+      "pesquisador": "P-001",
+      "duracao": 279,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.847585,
+      "lng": -43.389994,
+      "pesquisador": "P-004",
+      "duracao": 106,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.834487,
+      "lng": -43.339345,
+      "pesquisador": "P-006",
+      "duracao": 204,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867105,
+      "lng": -43.37945,
+      "pesquisador": "P-003",
+      "duracao": 201,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.836481,
+      "lng": -43.336921,
+      "pesquisador": "P-007",
+      "duracao": 167,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.85396,
+      "lng": -43.377567,
+      "pesquisador": "P-007",
+      "duracao": 184,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881817,
+      "lng": -43.326413,
+      "pesquisador": "P-008",
+      "duracao": 216,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.876529,
+      "lng": -43.359863,
+      "pesquisador": "P-002",
+      "duracao": 124,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862489,
+      "lng": -43.375868,
+      "pesquisador": "P-001",
+      "duracao": 219,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.863724,
+      "lng": -43.337776,
+      "pesquisador": "P-008",
+      "duracao": 313,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860607,
+      "lng": -43.389985,
+      "pesquisador": "P-008",
+      "duracao": 246,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.863201,
+      "lng": -43.363398,
+      "pesquisador": "P-009",
+      "duracao": 291,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86085,
+      "lng": -43.351073,
+      "pesquisador": "P-003",
+      "duracao": 173,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872239,
+      "lng": -43.338298,
+      "pesquisador": "P-009",
+      "duracao": 180,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86735,
+      "lng": -43.345628,
+      "pesquisador": "P-001",
+      "duracao": 253,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874285,
+      "lng": -43.343384,
+      "pesquisador": "P-006",
+      "duracao": 177,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.830567,
+      "lng": -43.358949,
+      "pesquisador": "P-002",
+      "duracao": 272,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.883758,
+      "lng": -43.366731,
+      "pesquisador": "P-009",
+      "duracao": 269,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84422,
+      "lng": -43.332066,
+      "pesquisador": "P-010",
+      "duracao": 219,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.855528,
+      "lng": -43.37824,
+      "pesquisador": "P-003",
+      "duracao": 253,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866896,
+      "lng": -43.353209,
+      "pesquisador": "P-009",
+      "duracao": 22,
+      "regiao": "Zona Leste",
+      "suspeita": true
+    },
+    {
+      "lat": -4.830282,
+      "lng": -43.323128,
+      "pesquisador": "P-005",
+      "duracao": 260,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.886526,
+      "lng": -43.387148,
+      "pesquisador": "P-008",
+      "duracao": 151,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.889077,
+      "lng": -43.344326,
+      "pesquisador": "P-009",
+      "duracao": 249,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.881535,
+      "lng": -43.34004,
+      "pesquisador": "P-008",
+      "duracao": 300,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.828991,
+      "lng": -43.361984,
+      "pesquisador": "P-007",
+      "duracao": 96,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892829,
+      "lng": -43.372613,
+      "pesquisador": "P-001",
+      "duracao": 152,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.859366,
+      "lng": -43.360475,
+      "pesquisador": "P-006",
+      "duracao": 285,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867719,
+      "lng": -43.346463,
+      "pesquisador": "P-001",
+      "duracao": 136,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845019,
+      "lng": -43.342816,
+      "pesquisador": "P-005",
+      "duracao": 299,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.844724,
+      "lng": -43.324325,
+      "pesquisador": "P-009",
+      "duracao": 298,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825092,
+      "lng": -43.378945,
+      "pesquisador": "P-009",
+      "duracao": 247,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862813,
+      "lng": -43.377255,
+      "pesquisador": "P-008",
+      "duracao": 293,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.886645,
+      "lng": -43.33179,
+      "pesquisador": "P-006",
+      "duracao": 142,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840219,
+      "lng": -43.390697,
+      "pesquisador": "P-003",
+      "duracao": 167,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.824077,
+      "lng": -43.382347,
+      "pesquisador": "P-002",
+      "duracao": 199,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872659,
+      "lng": -43.331124,
+      "pesquisador": "P-009",
+      "duracao": 152,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.851661,
+      "lng": -43.383879,
+      "pesquisador": "P-007",
+      "duracao": 196,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.859692,
+      "lng": -43.348778,
+      "pesquisador": "P-007",
+      "duracao": 297,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.850679,
+      "lng": -43.368113,
+      "pesquisador": "P-003",
+      "duracao": 101,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839522,
+      "lng": -43.32165,
+      "pesquisador": "P-001",
+      "duracao": 234,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845748,
+      "lng": -43.344794,
+      "pesquisador": "P-002",
+      "duracao": 219,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867351,
+      "lng": -43.334331,
+      "pesquisador": "P-004",
+      "duracao": 13,
+      "regiao": "Zona Sul",
+      "suspeita": true
+    },
+    {
+      "lat": -4.869368,
+      "lng": -43.38962,
+      "pesquisador": "P-005",
+      "duracao": 111,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845742,
+      "lng": -43.367482,
+      "pesquisador": "P-002",
+      "duracao": 220,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.836678,
+      "lng": -43.34728,
+      "pesquisador": "P-010",
+      "duracao": 171,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.878995,
+      "lng": -43.362839,
+      "pesquisador": "P-009",
+      "duracao": 264,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84999,
+      "lng": -43.337162,
+      "pesquisador": "P-009",
+      "duracao": 258,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.864129,
+      "lng": -43.33334,
+      "pesquisador": "P-004",
+      "duracao": 257,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.89096,
+      "lng": -43.335723,
+      "pesquisador": "P-009",
+      "duracao": 17,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.826979,
+      "lng": -43.340304,
+      "pesquisador": "P-002",
+      "duracao": 188,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.852097,
+      "lng": -43.363703,
+      "pesquisador": "P-006",
+      "duracao": 175,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.873559,
+      "lng": -43.336101,
+      "pesquisador": "P-004",
+      "duracao": 216,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848274,
+      "lng": -43.341957,
+      "pesquisador": "P-007",
+      "duracao": 236,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862281,
+      "lng": -43.368797,
+      "pesquisador": "P-003",
+      "duracao": 315,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86837,
+      "lng": -43.348852,
+      "pesquisador": "P-009",
+      "duracao": 161,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.843051,
+      "lng": -43.337267,
+      "pesquisador": "P-004",
+      "duracao": 135,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866588,
+      "lng": -43.332572,
+      "pesquisador": "P-007",
+      "duracao": 141,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.882552,
+      "lng": -43.323938,
+      "pesquisador": "P-010",
+      "duracao": 204,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.883886,
+      "lng": -43.331056,
+      "pesquisador": "P-008",
+      "duracao": 168,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892278,
+      "lng": -43.381676,
+      "pesquisador": "P-008",
+      "duracao": 244,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840623,
+      "lng": -43.387814,
+      "pesquisador": "P-010",
+      "duracao": 250,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.870788,
+      "lng": -43.35387,
+      "pesquisador": "P-003",
+      "duracao": 214,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.830513,
+      "lng": -43.368912,
+      "pesquisador": "P-006",
+      "duracao": 227,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.868044,
+      "lng": -43.341368,
+      "pesquisador": "P-001",
+      "duracao": 221,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892711,
+      "lng": -43.337321,
+      "pesquisador": "P-010",
+      "duracao": 149,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860784,
+      "lng": -43.341461,
+      "pesquisador": "P-001",
+      "duracao": 134,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.847945,
+      "lng": -43.368378,
+      "pesquisador": "P-001",
+      "duracao": 149,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872102,
+      "lng": -43.334923,
+      "pesquisador": "P-003",
+      "duracao": 260,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862613,
+      "lng": -43.361179,
+      "pesquisador": "P-010",
+      "duracao": 189,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.882598,
+      "lng": -43.382055,
+      "pesquisador": "P-008",
+      "duracao": 300,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839195,
+      "lng": -43.389861,
+      "pesquisador": "P-010",
+      "duracao": 160,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.880044,
+      "lng": -43.338708,
+      "pesquisador": "P-003",
+      "duracao": 318,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.824825,
+      "lng": -43.365749,
+      "pesquisador": "P-010",
+      "duracao": 172,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.886973,
+      "lng": -43.33712,
+      "pesquisador": "P-009",
+      "duracao": 314,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86963,
+      "lng": -43.383814,
+      "pesquisador": "P-007",
+      "duracao": 308,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.888751,
+      "lng": -43.389669,
+      "pesquisador": "P-004",
+      "duracao": 219,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.857465,
+      "lng": -43.349864,
+      "pesquisador": "P-008",
+      "duracao": 183,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.878495,
+      "lng": -43.342651,
+      "pesquisador": "P-003",
+      "duracao": 311,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.835044,
+      "lng": -43.328388,
+      "pesquisador": "P-003",
+      "duracao": 186,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846136,
+      "lng": -43.341552,
+      "pesquisador": "P-009",
+      "duracao": 313,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842016,
+      "lng": -43.341429,
+      "pesquisador": "P-006",
+      "duracao": 147,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.887034,
+      "lng": -43.364929,
+      "pesquisador": "P-009",
+      "duracao": 168,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.882809,
+      "lng": -43.390304,
+      "pesquisador": "P-001",
+      "duracao": 187,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.872299,
+      "lng": -43.36286,
+      "pesquisador": "P-009",
+      "duracao": 277,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86205,
+      "lng": -43.366832,
+      "pesquisador": "P-010",
+      "duracao": 254,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.891048,
+      "lng": -43.335238,
+      "pesquisador": "P-003",
+      "duracao": 182,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84142,
+      "lng": -43.35928,
+      "pesquisador": "P-005",
+      "duracao": 209,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.841374,
+      "lng": -43.383634,
+      "pesquisador": "P-007",
+      "duracao": 277,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.851823,
+      "lng": -43.354674,
+      "pesquisador": "P-009",
+      "duracao": 189,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.843683,
+      "lng": -43.330571,
+      "pesquisador": "P-003",
+      "duracao": 212,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.866997,
+      "lng": -43.321629,
+      "pesquisador": "P-003",
+      "duracao": 228,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.889872,
+      "lng": -43.357318,
+      "pesquisador": "P-004",
+      "duracao": 23,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.849266,
+      "lng": -43.347349,
+      "pesquisador": "P-002",
+      "duracao": 178,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.853845,
+      "lng": -43.37753,
+      "pesquisador": "P-002",
+      "duracao": 238,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.887075,
+      "lng": -43.353652,
+      "pesquisador": "P-010",
+      "duracao": 307,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839219,
+      "lng": -43.380204,
+      "pesquisador": "P-003",
+      "duracao": 131,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.840351,
+      "lng": -43.349978,
+      "pesquisador": "P-004",
+      "duracao": 108,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.839592,
+      "lng": -43.345391,
+      "pesquisador": "P-002",
+      "duracao": 245,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.89293,
+      "lng": -43.358474,
+      "pesquisador": "P-008",
+      "duracao": 237,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.855614,
+      "lng": -43.386105,
+      "pesquisador": "P-003",
+      "duracao": 106,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.875785,
+      "lng": -43.322188,
+      "pesquisador": "P-008",
+      "duracao": 287,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865505,
+      "lng": -43.38532,
+      "pesquisador": "P-008",
+      "duracao": 273,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.867066,
+      "lng": -43.377491,
+      "pesquisador": "P-002",
+      "duracao": 97,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.843717,
+      "lng": -43.348578,
+      "pesquisador": "P-008",
+      "duracao": 166,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874826,
+      "lng": -43.351107,
+      "pesquisador": "P-002",
+      "duracao": 127,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.827287,
+      "lng": -43.360722,
+      "pesquisador": "P-004",
+      "duracao": 25,
+      "regiao": "Zona Rural",
+      "suspeita": true
+    },
+    {
+      "lat": -4.831393,
+      "lng": -43.334463,
+      "pesquisador": "P-009",
+      "duracao": 18,
+      "regiao": "Zona Norte",
+      "suspeita": true
+    },
+    {
+      "lat": -4.885451,
+      "lng": -43.374315,
+      "pesquisador": "P-005",
+      "duracao": 180,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.833662,
+      "lng": -43.386448,
+      "pesquisador": "P-006",
+      "duracao": 191,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846819,
+      "lng": -43.390258,
+      "pesquisador": "P-010",
+      "duracao": 316,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.852875,
+      "lng": -43.346385,
+      "pesquisador": "P-004",
+      "duracao": 246,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860133,
+      "lng": -43.348767,
+      "pesquisador": "P-003",
+      "duracao": 233,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.879745,
+      "lng": -43.357699,
+      "pesquisador": "P-002",
+      "duracao": 296,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.849326,
+      "lng": -43.374269,
+      "pesquisador": "P-004",
+      "duracao": 19,
+      "regiao": "Zona Sul",
+      "suspeita": true
+    },
+    {
+      "lat": -4.890922,
+      "lng": -43.377152,
+      "pesquisador": "P-001",
+      "duracao": 187,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.878283,
+      "lng": -43.359066,
+      "pesquisador": "P-006",
+      "duracao": 123,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.844395,
+      "lng": -43.368743,
+      "pesquisador": "P-009",
+      "duracao": 144,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.842089,
+      "lng": -43.336073,
+      "pesquisador": "P-008",
+      "duracao": 244,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848333,
+      "lng": -43.335656,
+      "pesquisador": "P-010",
+      "duracao": 163,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.86839,
+      "lng": -43.350123,
+      "pesquisador": "P-008",
+      "duracao": 170,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.854734,
+      "lng": -43.385529,
+      "pesquisador": "P-009",
+      "duracao": 170,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.874721,
+      "lng": -43.337095,
+      "pesquisador": "P-009",
+      "duracao": 130,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.876639,
+      "lng": -43.34991,
+      "pesquisador": "P-004",
+      "duracao": 286,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.826965,
+      "lng": -43.390322,
+      "pesquisador": "P-003",
+      "duracao": 242,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83706,
+      "lng": -43.327037,
+      "pesquisador": "P-010",
+      "duracao": 179,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.835147,
+      "lng": -43.348765,
+      "pesquisador": "P-003",
+      "duracao": 236,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.855448,
+      "lng": -43.357522,
+      "pesquisador": "P-002",
+      "duracao": 135,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.892479,
+      "lng": -43.381012,
+      "pesquisador": "P-005",
+      "duracao": 212,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.850088,
+      "lng": -43.334301,
+      "pesquisador": "P-005",
+      "duracao": 310,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846334,
+      "lng": -43.386328,
+      "pesquisador": "P-009",
+      "duracao": 320,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.844386,
+      "lng": -43.338518,
+      "pesquisador": "P-002",
+      "duracao": 101,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860045,
+      "lng": -43.37146,
+      "pesquisador": "P-008",
+      "duracao": 277,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.862056,
+      "lng": -43.387657,
+      "pesquisador": "P-009",
+      "duracao": 103,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.891877,
+      "lng": -43.389044,
+      "pesquisador": "P-004",
+      "duracao": 156,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.878502,
+      "lng": -43.353081,
+      "pesquisador": "P-004",
+      "duracao": 238,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.871893,
+      "lng": -43.349079,
+      "pesquisador": "P-004",
+      "duracao": 112,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.833391,
+      "lng": -43.357251,
+      "pesquisador": "P-006",
+      "duracao": 139,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.887443,
+      "lng": -43.381371,
+      "pesquisador": "P-004",
+      "duracao": 204,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.83611,
+      "lng": -43.338461,
+      "pesquisador": "P-007",
+      "duracao": 228,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.832109,
+      "lng": -43.386101,
+      "pesquisador": "P-001",
+      "duracao": 208,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.88065,
+      "lng": -43.373572,
+      "pesquisador": "P-004",
+      "duracao": 145,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.826237,
+      "lng": -43.35726,
+      "pesquisador": "P-003",
+      "duracao": 205,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.860152,
+      "lng": -43.380169,
+      "pesquisador": "P-003",
+      "duracao": 180,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.827751,
+      "lng": -43.379635,
+      "pesquisador": "P-002",
+      "duracao": 104,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.843541,
+      "lng": -43.389022,
+      "pesquisador": "P-006",
+      "duracao": 303,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.82993,
+      "lng": -43.354702,
+      "pesquisador": "P-010",
+      "duracao": 196,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.837173,
+      "lng": -43.334004,
+      "pesquisador": "P-010",
+      "duracao": 122,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.879952,
+      "lng": -43.381597,
+      "pesquisador": "P-003",
+      "duracao": 138,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.84845,
+      "lng": -43.385413,
+      "pesquisador": "P-002",
+      "duracao": 254,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.837575,
+      "lng": -43.364703,
+      "pesquisador": "P-004",
+      "duracao": 119,
+      "regiao": "Zona Norte",
+      "suspeita": false
+    },
+    {
+      "lat": -4.824729,
+      "lng": -43.329885,
+      "pesquisador": "P-010",
+      "duracao": 191,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.864081,
+      "lng": -43.377845,
+      "pesquisador": "P-008",
+      "duracao": 270,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.846916,
+      "lng": -43.342035,
+      "pesquisador": "P-008",
+      "duracao": 204,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.830251,
+      "lng": -43.324146,
+      "pesquisador": "P-008",
+      "duracao": 235,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.859659,
+      "lng": -43.328174,
+      "pesquisador": "P-005",
+      "duracao": 151,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.848053,
+      "lng": -43.351667,
+      "pesquisador": "P-007",
+      "duracao": 285,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.888668,
+      "lng": -43.353508,
+      "pesquisador": "P-001",
+      "duracao": 242,
+      "regiao": "Zona Leste",
+      "suspeita": false
+    },
+    {
+      "lat": -4.845401,
+      "lng": -43.38068,
+      "pesquisador": "P-004",
+      "duracao": 170,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.825345,
+      "lng": -43.386883,
+      "pesquisador": "P-005",
+      "duracao": 221,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.854644,
+      "lng": -43.367381,
+      "pesquisador": "P-003",
+      "duracao": 312,
+      "regiao": "Centro",
+      "suspeita": false
+    },
+    {
+      "lat": -4.82758,
+      "lng": -43.369715,
+      "pesquisador": "P-001",
+      "duracao": 301,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.826472,
+      "lng": -43.361102,
+      "pesquisador": "P-003",
+      "duracao": 314,
+      "regiao": "Zona Sul",
+      "suspeita": false
+    },
+    {
+      "lat": -4.865235,
+      "lng": -43.369812,
+      "pesquisador": "P-002",
+      "duracao": 103,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.884456,
+      "lng": -43.346101,
+      "pesquisador": "P-002",
+      "duracao": 125,
+      "regiao": "Zona Rural",
+      "suspeita": false
+    },
+    {
+      "lat": -4.829378,
+      "lng": -43.335334,
+      "pesquisador": "P-002",
+      "duracao": 178,
+      "regiao": "Zona Norte",
+      "suspeita": false
     }
   ],
   "voto_estimulado": [
