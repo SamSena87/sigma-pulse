@@ -38,3 +38,7 @@ jobs:
           git config --local user.name "GitHub Action"
           git add sigma_pulse_500_entrevistas.csv resultado_sigma_pulse.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Atualiza dados estatísticos Sigma Pulse" && git push)
+      - name: Rodar Motor Estatístico (Ponderação + Auditoria)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python motor_estatistico.py
