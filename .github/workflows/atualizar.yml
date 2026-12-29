@@ -2,9 +2,10 @@ name: Atualizar Sigma Pulse
 
 on:
   workflow_dispatch: # Permite rodar manualmente clicando em um botão na aba Actions
+  schedule:
+    - cron: '0 * * * *' # Roda automaticamente de hora em hora
   push:
     paths:
-      - 'sigma_pulse_500_entrevistas.csv'
       - 'motor_estatistico.py'
       - 'gerar_dados_teste.py'
 
@@ -23,13 +24,20 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Gerar dados de teste (se o CSV não existir)
+      - name: Baixar entrevistas do Google Sheets
         run: |
-          if [ ! -f sigma_pulse_500_entrevistas.csv ]; then
-            python gerar_dados_teste.py
+          curl -L -sS "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdbv_AkFxkUEifGfuEhZlxGb64XuQaKNQxIZuO5-RrCn8H_SpiyUoF2qXA0OT8K4rpgP5MYdsrif5g/pub?gid=0&single=true&output=csv" -o dados_sheets.csv
+          LINHAS=$(wc -l < dados_sheets.csv)
+          if [ "$LINHAS" -gt 1 ]; then
+            cp dados_sheets.csv sigma_pulse_500_entrevistas.csv
+            echo "Planilha baixada com $((LINHAS - 1)) entrevista(s)."
+          else
+            echo "Planilha sem dados suficientes; mantendo base atual."
           fi
 
-      - name: Rodar Motor Estatístico (Ponderação + Auditoria)
+      - name: Rodar Motor Estatístico (Ponderação + Auditoria + IA)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python motor_estatistico.py
 
       - name: Salvar resultados no repositório
@@ -37,8 +45,4 @@ jobs:
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add sigma_pulse_500_entrevistas.csv resultado_sigma_pulse.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualiza dados estatísticos Sigma Pulse" && git push)
-      - name: Rodar Motor Estatístico (Ponderação + Auditoria)
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python motor_estatistico.py
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualiza dados estatísticos Sigma Pulse (Sheets)" && git push)
