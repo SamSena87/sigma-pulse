@@ -1,1 +1,40 @@
+name: Atualizar Sigma Pulse
 
+on:
+  workflow_dispatch: # Permite rodar manualmente clicando em um botão na aba Actions
+  push:
+    paths:
+      - 'sigma_pulse_500_entrevistas.csv'
+      - 'motor_estatistico.py'
+      - 'gerar_dados_teste.py'
+
+permissions:
+  contents: write
+
+jobs:
+  processar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Gerar dados de teste (se o CSV não existir)
+        run: |
+          if [ ! -f sigma_pulse_500_entrevistas.csv ]; then
+            python gerar_dados_teste.py
+          fi
+
+      - name: Rodar Motor Estatístico (Ponderação + Auditoria)
+        run: python motor_estatistico.py
+
+      - name: Salvar resultados no repositório
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add sigma_pulse_500_entrevistas.csv resultado_sigma_pulse.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atualiza dados estatísticos Sigma Pulse" && git push)
