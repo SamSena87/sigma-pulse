@@ -1,0 +1,147 @@
+{
+  "resumo": {
+    "total_bruto": 500,
+    "total_valido": 482,
+    "total_suspeito": 18,
+    "n_efetivo": 388.4,
+    "deff": 1.24,
+    "margem_erro_pp": 4.97,
+    "nivel_confianca_pct": 95
+  },
+  "auditoria": [
+    {
+      "pesquisador_id": "P-004",
+      "entrevistas_suspeitas": 10,
+      "total_coletado": 57,
+      "taxa_anomalia_pct": 17.5
+    },
+    {
+      "pesquisador_id": "P-009",
+      "entrevistas_suspeitas": 8,
+      "total_coletado": 68,
+      "taxa_anomalia_pct": 11.8
+    }
+  ],
+  "voto_estimulado": [
+    {
+      "categoria": "Ana Silva (Partido A)",
+      "bruto_pct": 31.1,
+      "ponderado_pct": 33.4,
+      "ajuste_pp": 2.3
+    },
+    {
+      "categoria": "Bruno Costa (Partido B)",
+      "bruto_pct": 32.4,
+      "ponderado_pct": 29.7,
+      "ajuste_pp": -2.7
+    },
+    {
+      "categoria": "Carla Mendes (Partido C)",
+      "bruto_pct": 20.1,
+      "ponderado_pct": 18.7,
+      "ajuste_pp": -1.4
+    },
+    {
+      "categoria": "Indeciso",
+      "bruto_pct": 9.1,
+      "ponderado_pct": 10.0,
+      "ajuste_pp": 0.9
+    },
+    {
+      "categoria": "Branco/Nulo",
+      "bruto_pct": 7.3,
+      "ponderado_pct": 8.1,
+      "ajuste_pp": 0.8
+    }
+  ],
+  "rejeicao": [
+    {
+      "categoria": "Rejeita todos",
+      "bruto_pct": 25.1,
+      "ponderado_pct": 25.8,
+      "ajuste_pp": 0.7
+    },
+    {
+      "categoria": "Carla Mendes (Partido C)",
+      "bruto_pct": 21.0,
+      "ponderado_pct": 20.9,
+      "ajuste_pp": -0.1
+    },
+    {
+      "categoria": "Bruno Costa (Partido B)",
+      "bruto_pct": 20.1,
+      "ponderado_pct": 20.1,
+      "ajuste_pp": 0.0
+    },
+    {
+      "categoria": "Ana Silva (Partido A)",
+      "bruto_pct": 17.2,
+      "ponderado_pct": 17.1,
+      "ajuste_pp": -0.1
+    },
+    {
+      "categoria": "Nao rejeita nenhum",
+      "bruto_pct": 16.6,
+      "ponderado_pct": 16.1,
+      "ajuste_pp": -0.5
+    }
+  ],
+  "avaliacao_prefeito": [
+    {
+      "categoria": "Otima/Boa",
+      "bruto_pct": 35.9,
+      "ponderado_pct": 35.7,
+      "ajuste_pp": -0.2
+    },
+    {
+      "categoria": "Regular",
+      "bruto_pct": 29.5,
+      "ponderado_pct": 29.4,
+      "ajuste_pp": -0.1
+    },
+    {
+      "categoria": "Ruim/Pessima",
+      "bruto_pct": 28.0,
+      "ponderado_pct": 27.3,
+      "ajuste_pp": -0.7
+    },
+    {
+      "categoria": "NS/NR",
+      "bruto_pct": 6.6,
+      "ponderado_pct": 7.6,
+      "ajuste_pp": 1.0
+    }
+  ],
+  "principal_problema": [
+    {
+      "categoria": "Saude",
+      "bruto_pct": 35.9,
+      "ponderado_pct": 36.0,
+      "ajuste_pp": 0.1
+    },
+    {
+      "categoria": "Infraestrutura",
+      "bruto_pct": 25.3,
+      "ponderado_pct": 24.8,
+      "ajuste_pp": -0.5
+    },
+    {
+      "categoria": "Seguranca",
+      "bruto_pct": 15.6,
+      "ponderado_pct": 15.7,
+      "ajuste_pp": 0.1
+    },
+    {
+      "categoria": "Educacao",
+      "bruto_pct": 11.4,
+      "ponderado_pct": 12.1,
+      "ajuste_pp": 0.7
+    },
+    {
+      "categoria": "Emprego",
+      "bruto_pct": 11.8,
+      "ponderado_pct": 11.4,
+      "ajuste_pp": -0.4
+    }
+  ]
+}
