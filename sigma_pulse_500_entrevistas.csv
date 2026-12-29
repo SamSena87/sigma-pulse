@@ -3,3 +3,5 @@ id_entrevista,pesquisador_id,timestamp,duracao_segundos,gps_lat,gps_lng,regiao,s
 8b49b7a7-a817-41d5-afd7-495cff1d8f2e,T-002,2026-12-29T05:00:04.478Z,45,"-4,869197","-43,409487",Zona Leste,Feminino,25-34,Medio,Bruno Costa (Partido B),Ana Silva (Partido A),Ruim/Pessima,Saude
 d6d77fc2-7af3-41e8-bcab-183d1985838d,T-002,2026-12-29T03:49:55.883Z,51,,,Zona Leste,Masculino,25-34,Superior,Ana Silva (Partido A),Bruno Costa (Partido B),Regular,Infraestrutura
 f636ef8b-628b-43f2-addb-991ebbc57d7a,T-002,2026-12-29T05:30:09.624Z,112,"-4,869198","-43,409483",Zona Norte,Feminino,25-34,Fundamental,Bruno Costa (Partido B),Carla Mendes (Partido C),Regular,Seguranca
+576b9559-6e1f-480a-a7e9-0eba33d53cca,T-006,2026-12-29T07:23:48.432Z,6819,"50,978904","6,037425",Zona Sul,Feminino,16-24,Fundamental,Bruno Costa (Partido B),Carla Mendes (Partido C),Regular,Saude
+8876e39c-2432-4979-a198-4ac5fd3fcd73,T-006,2026-12-29T07:25:59.831Z,131,"50,978904","6,037425",Zona Rural,Masculino,25-34,Fundamental,Bruno Costa (Partido B),Carla Mendes (Partido C),Otima/Boa,Saude
